@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="iLearn – Lernplattform für angehende Fachinformatiker: SQL, Netzwerke, Programmierung und mehr. Läuft im Browser, ohne Konto.">
+  <title>iLearn – Lernen für Fachinformatiker</title>
+  <script src="js/core/theme-init.js"></script>
+  <link rel="stylesheet" href="css/basis.css">
+</head>
+<body>
+  <a class="sprunglink" href="#cockpit">Zum Inhalt springen</a>
+  <header class="kopf">
+    <div class="kopf__innen">
+      <a href="./" class="kopf__logo">iLearn</a>
+      <button type="button" class="themeknopf" data-theme-toggle aria-label="Farbschema wechseln">
+        <span data-theme-symbol aria-hidden="true">A</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="seite">
+    <section class="intro">
+      <p class="intro__vorzeile">Fachinformatiker · Anwendungsentwicklung</p>
+      <h1>Verstehen, üben, wiederholen.</h1>
+      <p class="intro__text">
+        Eigene Erklärungen und Übungen für die Umschulung: Schritt für Schritt, auf dem Handy und am Rechner.
+        Dein Lernstand bleibt in deinem Browser. Es gibt kein Konto und kein Tracking.
+      </p>
+    </section>
+    <p id="speicher-warnung" class="meldung meldung--warnung" hidden>
+      Dein Browser erlaubt kein dauerhaftes Speichern. Dein Lernstand geht beim Schließen verloren – exportiere ihn unter „Mein Stand“.
+    </p>
+    <p id="status" class="meldung" role="status" aria-live="polite"></p>
+    <div id="cockpit" tabindex="-1">
+      <p class="meldung">Lernmodule werden geladen …</p>
+      <noscript><p class="meldung meldung--fehler">iLearn braucht JavaScript.</p></noscript>
+    </div>
+  </main>
+
+  <footer class="fuss">
+    <p>Eigene Lerninhalte, keine Prüfungsunterlagen der Schule.
+      <a href="rechtliches/impressum.html">Impressum</a> ·
+      <a href="rechtliches/datenschutz.html">Datenschutz</a></p>
+  </footer>
+  <script type="module" src="js/cockpit.js"></script>
+</body>
+</html>

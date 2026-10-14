@@ -1,0 +1,14 @@
+{
+  "name": "ilearn",
+  "version": "2.0.0",
+  "private": true,
+  "description": "iLearn – Lernplattform für angehende Fachinformatiker (statisch, ohne Konto, läuft über GitHub Pages)",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node werkzeuge/dev-server.mjs",
+    "test": "node --test",
+    "check": "node werkzeuge/pruefe_projekt.mjs",
+    "build": "node werkzeuge/baue.mjs"
+  }
+}

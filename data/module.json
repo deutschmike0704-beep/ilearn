@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "module": [
+    {
+      "id": "sql",
+      "titel": "SQL-Lernpfad",
+      "kurz": "Von den Grundbegriffen bis zur Prüfung: erklären, ausprobieren, üben. SQL läuft direkt im Browser.",
+      "url": "module/sql/",
+      "status": "in-arbeit",
+      "kennzeichen": "SQL",
+      "schwerpunkte": ["Datenbankentwurf", "MariaDB", "Abfragen", "JOINs"]
+    },
+    {
+      "id": "netzwerke",
+      "titel": "Netzwerke & Subnetting",
+      "kurz": "IP-Adressen, Subnetze, OSI-Modell und typische Prüfungsrechnungen.",
+      "url": "",
+      "status": "geplant",
+      "kennzeichen": "NW",
+      "schwerpunkte": ["IPv4/IPv6", "Subnetting", "OSI"]
+    },
+    {
+      "id": "programmierung",
+      "titel": "Programmierung & Algorithmen",
+      "kurz": "Pseudocode, Struktogramme, Ablaufpläne und Grundlagen der Anwendungsentwicklung.",
+      "url": "",
+      "status": "geplant",
+      "kennzeichen": "PG",
+      "schwerpunkte": ["Pseudocode", "Struktogramm", "Ablaufplan"]
+    },
+    {
+      "id": "uml",
+      "titel": "UML & Modellierung",
+      "kurz": "Klassen-, Use-Case- und Sequenzdiagramme lesen und zeichnen.",
+      "url": "",
+      "status": "geplant",
+      "kennzeichen": "UML",
+      "schwerpunkte": ["Klassendiagramm", "Use Case", "Sequenz"]
+    },
+    {
+      "id": "it-sicherheit",
+      "titel": "IT-Sicherheit & Datenschutz",
+      "kurz": "Schutzziele, Verschlüsselung, Angriffe und Datenschutz im Betrieb.",
+      "url": "",
+      "status": "geplant",
+      "kennzeichen": "IS",
+      "schwerpunkte": ["Schutzziele", "Kryptografie", "DSGVO"]
+    }
+  ]
+}

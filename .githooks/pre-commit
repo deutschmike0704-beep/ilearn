@@ -1,0 +1,5 @@
+#!/bin/sh
+# Bricht den Commit ab, wenn Schulmaterial, verbotene Dateien oder unsichere Muster im Projekt stecken.
+# Aktivieren (einmalig, pro Klon): git config core.hooksPath .githooks
+python -I werkzeuge/pruefe_urheberrecht.py --staged || exit 1
+node werkzeuge/pruefe_projekt.mjs || exit 1

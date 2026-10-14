@@ -1,0 +1,7 @@
+version: 2
+updates:
+  # Hält die festgepinnten GitHub Actions aktuell (ein Pull Request pro Update, mit Prüfung durch die CI).
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
